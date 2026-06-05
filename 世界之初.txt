@@ -8,7 +8,7 @@
 
  python
 # 定义三角塔的高度
-height = 4
+height = 6
 # 初始化数字
 num = 1
 # 循环打印三角塔
